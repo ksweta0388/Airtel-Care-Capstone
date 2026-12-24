@@ -102,8 +102,8 @@ Action 2 – Prioritize Support Requests (+0.686): The positive coefficient indi
 What the Coefficients Do Not Prove: Association does not imply causation. For example, the negative autopay coefficient does not prove that enrolling customers in autopay will directly reduce churn.
 
 For Part E-
-E-1: Extraction Trade-off and Error Analysis
 
+E-1: Extraction Trade-off and Error Analysis
 Second Attempt: Increases accepted tickets from 229 to 292, recovering 63 additional tickets. However, mean attempts increase from 1.000 to 1.237, and prompt character usage increases by 26.3%.
 Third Attempt: Recovers no additional tickets, while mean attempts increase to 1.263 and prompt characters increase from 280,729 to 287,348, adding unnecessary processing costs.
 Shipment Decision: Choose max_attempts = 2, as it achieves a 97.3% acceptance rate without unnecessary retries.
